@@ -15,7 +15,7 @@ In all other pages, the link image format does not require the extra `wiki` in t
 ```
 
 >>>
-
+Another way to do images is to dedicate a Github issue for images. Create a comment and drag & drop an image to it. Then copy and paste the full image path to the Wiki. While clever, I don't like it because I want the Wiki to be self-contained and source controlled.
 >>>
 
 - The `_Sidebar.md` contains a list of all sections, sub-sections and pages that the Wiki is composed of. It is like a launch pad for Wiki.
