@@ -12,3 +12,8 @@
 The richer the attributes/tags are, the richer the results would be. This can be contributed to by bunch of people. Perhaps we would able to provide diferent search indices for different content.  
 
 The main search document is therefore `Ayah`. Please see [auran-ayahs.csv](auran-ayahs.csv) for a sample source file. 
+
+![wiki Cake](wiki/images/cake.JPG)
+![sub-wiki Cake](images/cake.JPG)
+
+
