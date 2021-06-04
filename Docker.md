@@ -31,7 +31,7 @@ Pass all the settings as env variables to the Docker Github Package registery im
 - Create a an access token that you can use from your github account 
 - github -> settings-> Developer Settings -> tokens -> Personal access tokens 
 - Make sure the token has Read and/or Write access to github registry 
-- Then login to the registry: 1docker login docker.pkg.github.com --username <your_user_name> --password <generated_token_not_password>1
+- Then login to the registry: `docker login docker.pkg.github.com --username <your_user_name> --password <generated_token_not_password>`
 - Now pull/push to the registry should work 
 
 ```
