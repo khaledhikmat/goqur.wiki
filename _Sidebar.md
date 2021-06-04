@@ -1,1 +1,2 @@
-[Home](Home.md)
+[Home](wiki/Home.md)
+[Another](wiki/Another.md)
