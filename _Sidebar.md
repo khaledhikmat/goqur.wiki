@@ -1,8 +1,16 @@
 General Info
 ========
 - [[What is goqur?|Home]]
-- [[VS Code|VSCode]]
 - [[References|References]]
+
+Developer Notes
+========
+- [[VS Code Settings|VSCode]]
+- [[Github Actions|Actions]]
+
+Tools
+========
+- [[Manager|Manager]]
 
 Azure
 ========
@@ -16,6 +24,5 @@ Design Notes
 - [[Microservices|Microservices]]
 - [[.NET5|Dotnet5]]
 - [[Nuget|Nuget]]
-- [[Manager|Manager]]
 - [[Docker|Docker]]
 - [[Kubernetes|Kubernetes]]

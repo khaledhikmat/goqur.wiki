@@ -16,7 +16,7 @@
 - Remember to disable the function app function to debug locally so it will not listen in the same blob storage
 - .NET5 is not supported in all bindings and definitely it does not work with duarable functions. This is a sample out-of-process function app that shows how to inject [https://github.com/Azure/azure-functions-dotnet-worker/tree/main/samples/FunctionApp](https://github.com/Azure/azure-functions-dotnet-worker/tree/main/samples/FunctionApp). Here is what the documentation says anout .NET 5 support:
 
-> A .NET 5 function app runs in an isolated worker process. Instead of building a .NET library loaded by our host, you build a .> NET console app that references a worker SDK.
+> A .NET 5 function app runs in an isolated worker process. Instead of building a .NET library loaded by our host, you build a Dotnet console app that references a worker SDK.
 
 > This brings immediate benefits: you have full control over the application’s startup and the dependencies it consumes. The new programming model also adds support for custom middleware which has been a frequently requested feature.
 
