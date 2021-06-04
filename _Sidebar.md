@@ -1,2 +1,1 @@
-This is my side bar!!
-[Home](home.md)
+[Home](Home.md)
