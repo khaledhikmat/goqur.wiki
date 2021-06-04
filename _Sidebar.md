@@ -1,7 +1,7 @@
 General Info
 ========
 - [[What is goqur?|Home]]
-- [[VS Code|VSCode.md]]
+- [[VS Code|VSCode]]
 - [[References|References]]
 
 Azure
