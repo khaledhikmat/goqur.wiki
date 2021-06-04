@@ -1,2 +1,2 @@
 [Home](wiki/Home.md)
-[Another](wiki/Another.md)
+[[Another Page|Another]]
