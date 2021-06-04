@@ -1,2 +1,2 @@
-[Home](wiki/Home.md)
-[[Another Page|Another]]
+- [[Home|Home]]
+- [[Another|Another]]
