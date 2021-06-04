@@ -13,7 +13,6 @@ The richer the attributes/tags are, the richer the results would be. This can be
 
 The main search document is therefore `Ayah`. Please see [auran-ayahs.csv](auran-ayahs.csv) for a sample source file. 
 
-![wiki Cake](wiki/images/cake.JPG)
-![sub-wiki Cake](images/cake.JPG)
+![Sub-wiki Cake](media/cake.JPG)
 
 
