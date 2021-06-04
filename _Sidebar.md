@@ -7,6 +7,7 @@ Developer Notes
 ========
 - [[VS Code Settings|VSCode]]
 - [[Github Actions|Actions]]
+- [[Docker|Docker]]
 
 Tools
 ========
@@ -24,5 +25,7 @@ Design Notes
 - [[Microservices|Microservices]]
 - [[.NET5|Dotnet5]]
 - [[Nuget|Nuget]]
-- [[Docker|Docker]]
+
+Deployment
+========
 - [[Kubernetes|Kubernetes]]
