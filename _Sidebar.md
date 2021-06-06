@@ -8,12 +8,13 @@ Developer Notes
 - [[Getting Started|Getting Started]]
 - [[VS Code Settings|VS Code]]
 - [[Github Actions|Actions]]
-- [[Docker|Docker]]
+- [[.NET5|Dotnet5]]
+- [[Nuget|Nuget]]
 
-Tools
+Design Notes
 ========
-- [[Manager|Manager]]
-- [[Prepare for Upload|Prepare for Upload]]
+- [[Data Source|Data Source]]
+- [[Indexing Process|Indexing Process]]
 
 Azure
 ========
@@ -21,12 +22,13 @@ Azure
 - [[Azure Cognitive Search Service|Azure Search Service]]
 - [[Azure Resources|Azure Resources]]
 
-Design Notes
-========
-- [[Data Source|Data Source]]
-- [[.NET5|Dotnet5]]
-- [[Nuget|Nuget]]
-
 Deployment
 ========
+- [[Docker|Docker]]
 - [[Kubernetes|Kubernetes]]
+
+Tools
+========
+- [[Manager|Manager]]
+- [[Prepare for Upload|Prepare for Upload]]
+
