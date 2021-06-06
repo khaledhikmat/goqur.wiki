@@ -5,6 +5,7 @@ General Info
 
 Developer Notes
 ========
+- [[Getting Started|Getting Started]]
 - [[VS Code Settings|VS Code]]
 - [[Github Actions|Actions]]
 - [[Docker|Docker]]
