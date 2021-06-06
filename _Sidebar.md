@@ -17,11 +17,11 @@ Azure
 ========
 - [[Azure Functions|"Azure Functions"]]
 - [[Azure Cognitive Search Service|"Azure Search Service"]]
-- [[Azure Resources|AzureResources]]
+- [[Azure Resources|Azure Resources]]
 
 Design Notes
 ========
-- [[Data Source|DataSource]]
+- [[Data Source|Data Source]]
 - [[Microservices|Microservices]]
 - [[.NET5|Dotnet5]]
 - [[Nuget|Nuget]]
