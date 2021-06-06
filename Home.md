@@ -1,4 +1,7 @@
-This platform is called `goqur`. It is pronounced `go cure`. It is meant to provide a set of API Endpoints to explore the different nouns and concepts in ayahs of the Quran.
+This platform is called `goqur`. It is pronounced `go cure`. It is meant to provide a set of API Endpoints to explore the different nouns and concepts in ayahs of the Quran. There are available Quran APIs in different phases of development and maturity. But the following can be investigated for possible integration:
+- [https://quran.api-docs.io/v3/verses](https://quran.api-docs.io/v3/verses)
+- [https://alquran.cloud/api](https://alquran.cloud/api) and 
+- [http://docs.globalquran.com/Tutorials](http://docs.globalquran.com/Tutorials)
 
 This Wiki acts as a technical documentation for `goqur`. Please note the following housekeeping notes about this Wiki: 
 - The Wiki repository is cloned and edited locally before it is pushed to the actual Wiki. Hence please do not attempt to modify the Wiki directly from the Github site

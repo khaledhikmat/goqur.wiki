@@ -1,6 +1,4 @@
-## Docker
-
-[Microsoft Azure Functions Images](https://github.com/Azure/azure-functions-docker)
+Microsoft Azure Functions images are maintained [here](https://github.com/Azure/azure-functions-docker). 
 
 To initialize a Docker file, use this command in the functions app project:
 ```

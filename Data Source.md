@@ -13,6 +13,7 @@ The richer the attributes/tags are, the richer the results would be. This can be
 
 The main search document is therefore `Ayah`. Please see [auran-ayahs.csv](auran-ayahs.csv) for a sample source file. 
 
-![Sub-wiki Cake](media/cake.JPG)
+> The CSV file that is saved from Excel does not contain double-quotes on every field. There is a specific [[Prepare for Upload|Prepare for Upload]] tool that prepares the CSV file for upload `prepare-ayahs-4-upload.pd1`. 
+
 
 

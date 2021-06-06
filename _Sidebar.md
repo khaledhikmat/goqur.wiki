@@ -12,6 +12,7 @@ Developer Notes
 Tools
 ========
 - [[Manager|Manager]]
+- [[Prepare for Upload|Prepare for Upload]]
 
 Azure
 ========
@@ -22,7 +23,6 @@ Azure
 Design Notes
 ========
 - [[Data Source|Data Source]]
-- [[Microservices|Microservices]]
 - [[.NET5|Dotnet5]]
 - [[Nuget|Nuget]]
 

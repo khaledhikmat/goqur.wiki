@@ -1,0 +1,1 @@
+This Powershell tool forces a double quotation on each CSV field before uploading. It is mainly used in the `upload-ayahs-csv` Github Action to convert the source CSV file `quran-ayahs.csv` to `uploads\quran-ayahs-2-upload.csv`.

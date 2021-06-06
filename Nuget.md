@@ -14,4 +14,3 @@ cd csharp
 dotnet add functionsapp/functionsapp.csproj reference shared/shared.csproj
 ```
 
-- Omni sharp needed help by selecting the project
