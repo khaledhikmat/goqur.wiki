@@ -1,4 +1,4 @@
-*Custom handlers are a thing in Functions. This source code has an [example](golang/server.go) in Go. But obviously it makes more sense to use C# for this purpose since the client SDKs are much richer.*
+*Custom handlers are a thing in .NET 5 Functions. This source code has an [example](golang/server.go) in Go. But obviously it makes more sense to use C# for this purpose since the client SDKs are much richer.*
 
 - .NET5 is not supported in all bindings and definitely it does not work with duarable functions. This is a sample out-of-process function app that shows how to inject [https://github.com/Azure/azure-functions-dotnet-worker/tree/main/samples/FunctionApp](https://github.com/Azure/azure-functions-dotnet-worker/tree/main/samples/FunctionApp). Here is what the documentation says anout .NET 5 support:
 
