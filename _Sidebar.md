@@ -5,7 +5,7 @@ General Info
 
 Developer Notes
 ========
-- [[VS Code Settings|"VSCode"]]
+- [[VS Code Settings|VS Code]]
 - [[Github Actions|Actions]]
 - [[Docker|Docker]]
 
@@ -15,8 +15,8 @@ Tools
 
 Azure
 ========
-- [[Azure Functions|"Azure Functions"]]
-- [[Azure Cognitive Search Service|"Azure Search Service"]]
+- [[Azure Functions|Azure Functions]]
+- [[Azure Cognitive Search Service|Azure Search Service]]
 - [[Azure Resources|Azure Resources]]
 
 Design Notes
