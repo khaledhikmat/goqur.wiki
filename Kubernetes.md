@@ -1,5 +1,3 @@
-## Kubernetes
-
 Deploy to the default namespace. Make sure to update the env variables in `deployment.yml` for your environment:
 ```
 kubectl apply -f k8s/functions/deployment.yml

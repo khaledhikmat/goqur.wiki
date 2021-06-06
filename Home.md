@@ -1,4 +1,6 @@
-This platform is called `goqur`. It is pronounced `go cure`. It is meant to provide a set of API Endpoints to explore the different nouns and concepts in ayahs of the Quran. There are available Quran APIs in different phases of development and maturity. But the following can be investigated for possible integration:
+`goqur`, pronounced `go cure`, is a platform to provide a set of API Endpoints to explore the different nouns and concepts in ayahs of the Quran. 
+
+There are other available Quran APIs in different phases of development and maturity. The following can be investigated for possible integration:
 - [https://quran.api-docs.io/v3/verses](https://quran.api-docs.io/v3/verses)
 - [https://alquran.cloud/api](https://alquran.cloud/api) and 
 - [http://docs.globalquran.com/Tutorials](http://docs.globalquran.com/Tutorials)
