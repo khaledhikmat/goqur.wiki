@@ -14,7 +14,8 @@ Developer Notes
 Design Notes
 ========
 - [[Data Source|Data Source]]
-- [[Indexing Process|Indexing Process]]
+- [[Index Process|Index Process]]
+- [[Explore Process|Explore Process]]
 
 Azure
 ========
