@@ -19,13 +19,13 @@ All other pages use a link image format that does not require the extra `wiki` i
 ![Cake](media/cake.JPG)
 ```
 
-> Another way to do images is to dedicate a Github issue for images. Create an issue comment and drag & drop an image to it. Then copy and paste the full image path to the Wiki. While clever, I don't like it because I want the Wiki to be self-contained and source controlled.
+> Another way to handle images is to dedicate a Github issue for images. Create an issue comment and drag & drop an image to it. Then copy and paste the full image path to the Wiki. While clever, I don't like it because I want the Wiki to be self-contained and source controlled.
 
 - The `_Sidebar.md` contains a list of all sections, sub-sections and pages that the Wiki is composed of. It is like a launch pad for Wiki.
 - The `_Footer` contains the footer message for every page.
 - The Wiki file structure is flat! There are no nested pages. But sections and sub-sections can be accomplished using the `_Sidebar`. 
 - I could not find a way to override the Wiki page title. Unfortunately it shows the file name i.e. `VSCode` where I want it to show as `VS Code` for example. It seems to be an expected behavior as the page name becomes the the slug in the URL. In any case, I renamed the files with spaces to display properly as titles i.e. `VS Code.md` as opposed to `VSCode.md`.
-- [Mermaid](https://mermaid-js.github.io/mermaid/#/) is unfortunately not natively supported in Github markdown. But if you add [browser extension](https://chrome.google.com/webstore/detail/github-%2B-mermaid/goiiopgdnkogdbjmncgedmgpoajilohe/related?hl=en), it displays Mermaid diagrams in `.md` files. Use [Mermaid live editor](https://mermaid-js.github.io/mermaid-live-editor/) to try things out. If you have the extension installed, you should see a diagram appears below:
+- [Mermaid](https://mermaid-js.github.io/mermaid/#/) is unfortunately not natively supported in Github markdown. But if you add [this browser extension](https://chrome.google.com/webstore/detail/github-%2B-mermaid/goiiopgdnkogdbjmncgedmgpoajilohe/related?hl=en), it displays Mermaid diagrams in `.md` files. Use [Mermaid live editor](https://mermaid-js.github.io/mermaid-live-editor/) to try things out. If you have the extension installed, you should see a diagram appears below:
 
 ```mermaid
 graph TD
